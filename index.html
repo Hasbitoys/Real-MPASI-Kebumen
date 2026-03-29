@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MPASI-kebumen</title>
+<meta name="description" content="Jual berbagai jajanan tradisional Indonesia seperti klepon, onde-onde, nagasari, lemper dan lainnya. Tersedia 50 jenis jajanan nusantara.">
+<link rel="icon" href="logo2.jpg">
+</head>
+<style>
+
+/* ========================= */
+/* RESET CSS */
+/* ========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#fafafa;
+line-height:1.6;
+}
+
+/* ========================= */
+/* NAVBAR */
+/* ========================= */
+
+header{
+background: rgb(246, 243, 226);
+color:rgb(0, 0, 0);
+padding:20px;
+position:sticky;
+top:0;
+z-index:999;
+
+}
+
+
+.container{
+width:95%;
+max-width:1200px;
+margin:auto;
+
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+.logo img {
+    width: 70px;   /* ukuran logo */
+    
+    
+}
+nav h2 {
+  font-family: 'Times New Roman', Times, serif;
+  font-style: inherit;
+  margin-left: 0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+align-items: center;
+margin: 10px;
+}
+
+nav a{
+color:rgb(0, 0, 0);
+text-decoration:none;
+font-weight:bold;
+margin: 10px;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+    padding:0px;
+  }
+
+  nav ul{
+    flex-wrap:wrap; /* biar turun ke bawah */
+    justify-content:center;
+    gap:0px;
+  }
+
+  nav a{
+    font-size:15px;
+  }
+
+}
+
+/* ========================= */
+/* HERO */
+/* ========================= */
+
+.hero{
+    
+background-image: url(Thumbnail\ Youtube\ Tips\ Traveling\ Minimalis\ Simpel\ Cokelat\ Krem\ \(2\).png);
+background-size:cover;
+background-position:center;
+background-repeat: no-repeat;
+
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+
+
+}
+@media(max-width:768px){
+  .hero{
+    background-size: contain;
+
+  }
+
+}
+
+.hero h1{
+font-size:50px;
+font-style:italic;
+padding:10px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color: rgb(57, 56, 95);
+
+}
+
+.hero p{
+margin-top:px;
+font-size:18px;
+background-color: #511414;
+border-radius: 10px;
+bor
+}
+
+/* ========================= */
+/* SECTION */
+/* ========================= */
+
+section{
+padding:60px 0;
+margin: 10px;
+}
+
+.title{
+text-align:center;
+margin-bottom:40px;
+}
+
+.title h2{
+font-size:35px;
+color:#812e2e;
+background-color: #fff9f9;
+border-radius: 20px;
+margin: auto;
+}
+
+/* ========================= */
+/* PRODUK */
+/* ========================= */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.product{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.product:hover{
+transform:translateY(-5px);
+}
+
+.product img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.product h3{
+margin:10px 0;
+font-size:18px;
+}
+
+.price{
+color:#8B0000;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+button{
+background:#8B0000;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#a30000;
+}
+
+/* ========================= */
+/* TENTANG */
+/* ========================= */
+
+.about{
+margin-top: 20px;
+  width: auto;
+  padding: 20px;
+   border: 1px solid #ccc;
+  border-radius: 50px;
+background:#edd7be;
+display:grid;
+justify-content: center;
+
+}
+
+
+.about p{
+  width: auto;
+  padding: 20px;
+   border: 5px solid #020202;
+  border-radius: 30px;
+  border-style: double;
+max-width:800px;
+margin:10px;
+text-align:center;
+font-size:18px;
+background-color: #f0f0f0;
+
+
+}
+.testi-wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+}
+
+.testi {
+    width: 80%;
+    height: auto;
+    border-radius: 100pxpx;
+    margin: auto;
+
+}
+.testi img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    
+}
+
+/* Desktop */
+@media(min-width: 768px) {
+    .testi-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+        
+    }
+}
+
+/* ========================= */
+/* ORDER */
+/* ========================= */
+
+.order{
+background:#f0f0f0;
+}
+
+.steps{
+max-width:800px;
+margin:auto;
+}
+
+.steps li{
+margin:10px 0;
+}
+
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+</style>
+
+
+
+<body>
+
+<!-- ========================= -->
+<!-- NAVBAR -->
+<!-- ========================= -->
+
+<header>
+<div class="container">
+<nav>
+      <div class="logo">
+        <img src="logo2.jpg" alt="Logo">
+    </div>
+
+<h2>REAL MP-ASI Kebumen</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#produk">Produk</a></li>
+<li><a href="#order">Testimoni</a></li>
+</ul>
+
+</nav>
+</div>
+</header>
+
+
+<!-- ========================= -->
+<!-- HERO -->
+<!-- ========================= -->
+
+<section class="hero">
+
+<div>
+<h1>REAL MP-ASI Kebumen</h1>
+
+<p> by : Dr. Fitri Wulansari</p>
+</div>
+
+</section>
+<section id="tentang" class="about">
+
+<div class="container">
+
+<div class="title">
+<h2>Tentang Kami</h2>
+</div>
+
+<p>
+
+REALMPASI adalah produk makanan pendamping ASI (MPASI) premium yang dirancang khusus untuk mendukung tumbuh kembang bayi secara optimal. Kami percaya bahwa nutrisi di awal kehidupan adalah fondasi utama kesehatan anak di masa depan, sehingga setiap produk dibuat dengan standar kualitas terbaik, aman, dan bergizi lengkap.
+</p>
+<p>
+
+REALMPASI menghadirkan inovasi MPASI berbasis protein hewani berkualitas tinggi, menggunakan bahan utama seperti daging sapi pilihan, kaldu ayam dan sapi, ikan lele, belut, serta berbagai bahan bernutrisi tinggi lainnya yang kaya zat besi, protein, dan energi. Kandungan ini sangat penting untuk mendukung perkembangan otak, meningkatkan daya tahan tubuh, serta membantu pertumbuhan bayi secara maksimal.
+
+Keunggulan 
+
+</p>
+<p>
+
+REALMPASI juga terletak pada penggunaan rempah-rempah tradisional alami seperti kunyit, jahe, dan bawang putih dalam takaran yang aman dan sesuai untuk bayi. Selain memberikan cita rasa alami yang lezat, bahan ini juga memiliki manfaat untuk membantu sistem pencernaan dan meningkatkan imunitas si kecil.
+
+</p>
+<p>
+REALMPASI didirikan dan dikembangkan langsung oleh Dr. FITRI WULANSARI, seorang profesional yang memiliki kompetensi di bidang kesehatan serta telah mengikuti pelatihan khusus MPASI. Dengan latar belakang ini, setiap produk REALMPASI tidak hanya dibuat dengan cinta, tetapi juga berdasarkan pengetahuan dan standar nutrisi yang tepat untuk bayi.
+</p>
+<p>
+Kami sangat mengutamakan kualitas dan keamanan. Seluruh proses produksi dilakukan secara higienis, tanpa bahan pengawet, tanpa pewarna buatan, dan tanpa tambahan MSG. Nutrisi dijaga tetap utuh agar bayi mendapatkan manfaat terbaik dari setiap suapan.
+</p>
+<p>
+
+Yang paling penting, REALMPASI telah memiliki sertifikasi HALAL dari Majelis Ulama Indonesia (MUI), sehingga orang tua tidak perlu ragu dalam memilih produk ini. Kami memastikan seluruh bahan dan proses produksi sesuai dengan prinsip kehalalan dan keamanan pangan.
+</p>
+<p>
+    REALMPASI melayani pemesanan dan distribusi di seluruh wilayah Kabupaten Kebumen, meliputi:
+
+Kebumen, Gombong, Karanganyar, Kutowinangun, Prembun, Petanahan, Ambal, Mirit, Bonorowo, Padureso, Poncowarno, Alian, Karangsambung, Sadang, Pejagoan, Sruweng, Adimulyo, Buayan, Rowokele, Ayah, Kuwarasan, Klirong, Buluspesantren, dan Sempor.
+
+Dengan jangkauan luas ini, 
+</p>
+<p>
+REALMPASI siap menjadi pilihan utama bagi para orang tua di seluruh kecamatan Kebumen yang menginginkan MPASI sehat, halal, dan berkualitas premium.
+</p>
+<p>
+
+REALMPASI bukan sekadar makanan bayi, tetapi solusi nutrisi lengkap bagi orang tua yang ingin memberikan yang terbaik untuk buah hati. Dengan kualitas premium, bahan alami, dan standar terpercaya, REALMPASI hadir sebagai pilihan tepat untuk mendukung tumbuh kembang generasi masa depan yang sehat, kuat, dan cerdas.
+
+</p>
+
+</div>
+</section>
+
+
+<!-- ========================= -->
+<!-- PRODUK -->
+<!-- ========================= -->
+
+<section id="produk">
+
+<div class="container">
+
+<div class="title">
+<h2>Menu Real MPASI</h2>
+</div>
+
+<div class="products">
+
+<!-- PRODUK 1 -->
+<div class="product">
+<img src="HATI.webp">
+<h3>Hati Ayam Bumbu Empal</h3>
+<p class="price">Rp40.000</p>
+<button>komposisi :
+  <br>
+  hati ayam, dll</button>
+
+</div>
+
+<!-- PRODUK 2 -->
+<div class="product">
+<img src="baksosapi.webp">
+<h3>Bakso Sapi Premium</h3>
+<p class="price">Rp40.000</p>
+<button>komposisi :
+  <br>
+  daging sapi, dll</button>
+
+</div>
+
+<!-- PRODUK 3 -->
+<div class="product">
+<img src="barongkopisang.webp">
+<h3>Barongko Pisang</h3>
+<p class="price">Rp3.000</p>
+
+</div>
+
+<!-- PRODUK 4 -->
+<div class="product">
+<img src="chickeneggroll.webp">
+<h3>Chicken Egg Roll</h3>
+<p class="price">Rp35.000</p>
+<button>komposisi :
+  <br>
+  daging ayam, dll</button>
+</div>
+
+<!-- PRODUK 5 -->
+<div class="product">
+<img src="filletlele.webp">
+<h3>Fillet Lele</h3>
+<p class="price">Rp60.000</p>
+
+</div>
+
+<!-- PRODUK 6 -->
+<div class="product">
+<img src="gadondagingsapi.webp">
+<h3>Gadon Daging Sapi</h3>
+<p class="price">Rp40.000</p>
+
+</div>
+
+<!-- PRODUK 7 -->
+<div class="product">
+<img src="lidah.webp">
+<h3>Lidah Sapi Bumbu Empal</h3>
+<p class="price">Rp45.000</p>
+
+</div>
+
+<!-- PRODUK 8 -->
+<div class="product">
+<img src="nughetotaksapi.webp">
+<h3>Nugget Otak Sapi</h3>
+<p class="price">Rp45.000</p>
+
+</div>
+
+<!-- PRODUK 9 -->
+<div class="product">
+<img src="otakotakikantengiri.webp">
+<h3>Otak-0tak Ikan Tengiri</h3>
+<p class="price">Rp40.000</p>
+
+</div>
+
+<!-- PRODUK 10 -->
+<div class="product">
+<img src="pepesbelutsawah.webp">
+<h3>Pepes Belut Sawah</h3>
+<p class="price">Rp40.000</p>
+
+</div>
+
+<!-- PRODUK 11 -->
+<div class="product">
+<img src="pepesikandori.webp">
+<h3>Pepes Ikan Dori</h3>
+<p class="price">Rp40.000</p>
+
+</div>
+
+<!-- PRODUK 12 -->
+<div class="product">
+<img src="pepeskembung.webp">
+<h3>Pepes Ikan Kembung</h3>
+<p class="price">Rp45.000</p>
+
+</div>
+
+<!-- PRODUK 13 -->
+<div class="product">
+<img src="pepesudang.webp">
+<h3>Pepes Udang Premium</h3>
+<p class="price">Rp40.000</p>
+
+</div>
+
+<!-- PRODUK 14 -->
+<div class="product">
+<img src="sempolotaksapi.webp">
+<h3>Sempol Otak Sapi</h3>
+<p class="price">Rp3.000</p>
+<button>komposisi : otak sapi, dll</button>
+</div>
+
+<!-- PRODUK 15 -->
+<div class="product">
+<img src="sotocekerayam.webp">
+<h3>Soto Ceker Ayam</h3>
+<p class="price">Rp30.000</p>
+
+</div>
+
+<!-- PRODUK 16-50 -->
+<!-- Untuk memperpanjang sampai 50 produk -->
+
+<!-- contoh -->
+
+
+
+<!-- bisa ditambah sampai 50 item -->
+
+</div>
+</div>
+
+</section>
+
+
+<!-- ========================= -->
+<!-- TENTANG -->
+<!-- ========================= -->
+
+<section id="order" class="about">
+
+<div class="container">
+
+<div class="title">
+<h2>TESTIMONI</h2>
+</div>
+<div>
+
+<div class="testi">
+<img src="testimoni1.webp">
+
+</div>
+
+<div class="testi">
+<img src="testimoni2.webp">
+
+</div>
+
+<div class="testi">
+<img src="testimoni3.webp">
+
+</div>
+
+</div>
+</section>
+
+
+<!-- ========================= -->
+<!-- CARA PESAN -->
+<!-- ========================= -->
+
+
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+<p>© 2026 REAL MPASI</p>
+<p>Pesan via WhatsApp : 08xxxxxxxxxx</p>
+
+</footer>
+
+
+</body>
+</html>
